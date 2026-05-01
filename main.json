@@ -1,0 +1,60 @@
+{
+  "streams": [
+    {
+      "id": "drm_stream_1",
+      "name": "🏆 Champions League Final 2024",
+      "description": "Real Madrid vs Bayern Munich - Live from Wembley Stadium",
+      "type": "dash",
+      "url": "https://a201aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/dash/enc/pnu10tp36z/out/v1/912e9db56d75403b8a9ac0a719110f36/cenc.mpd",
+      "drm": {
+        "enabled": true,
+        "system": "widevine",
+        "keys": {
+          "192b1115da041585c77200128549efa1": "634e10efe4abbb14be400a3ccbac0258"
+        }
+      },
+      "thumbnail": "https://images.unsplash.com/photo-1522778119026-d647f0596c20",
+      "sport": "Football",
+      "event": "Champions League Final",
+      "teams": {
+        "home": "Real Madrid",
+        "away": "Bayern Munich"
+      },
+      "isLive": true,
+      "startTime": "2024-06-01T19:00:00Z"
+    },
+    {
+      "id": "hls_stream_1",
+      "name": "🏀 NBA Finals Game 7",
+      "description": "Lakers vs Celtics - Championship Decider",
+      "type": "hls",
+      "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8",
+      "thumbnail": "https://images.unsplash.com/photo-1546519638-68e109498ffc",
+      "sport": "Basketball",
+      "event": "NBA Finals",
+      "teams": {
+        "home": "Lakers",
+        "away": "Celtics"
+      },
+      "isLive": true,
+      "startTime": "2024-06-10T18:00:00Z"
+    },
+    {
+      "id": "hls_stream_2",
+      "name": "🎾 Wimbledon Final",
+      "description": "Djokovic vs Alcaraz - Grand Slam Final",
+      "type": "hls",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+      "thumbnail": "https://images.unsplash.com/photo-1521537634581-0fced2bee160",
+      "sport": "Tennis",
+      "event": "Wimbledon Final",
+      "teams": {
+        "home": "Djokovic",
+        "away": "Alcaraz"
+      },
+      "isLive": true,
+      "startTime": "2024-07-05T14:00:00Z"
+    }
+  ],
+  "lastUpdated": "2024-01-01T00:00:00Z"
+}
